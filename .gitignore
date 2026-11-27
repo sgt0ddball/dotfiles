@@ -16,3 +16,4 @@
 .RData
 .Rhistory
 .ssh/
+zebar/tmp-*/
