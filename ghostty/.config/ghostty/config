@@ -42,7 +42,7 @@
 
 ## Ryan's Config Lines
 
-command = /opt/homebrew/bin/tmux -f ~/.config/tmux/tmux.conf new-session -A -s main
+# command = /opt/homebrew/bin/tmux -f ~/.config/tmux/tmux.conf new-session -A -s main
 
 # Theme
 theme = Apple Classic

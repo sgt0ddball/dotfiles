@@ -30,3 +30,8 @@ unset __conda_setup
 export STARSHIP_CONFIG="$HOME/.config/starship/starship.toml"
 eval "$(starship init zsh)"
 
+export TERM=xterm-256color
+
+# tmux sessions
+alias tcode='tmux new -A -s code'
+alias tutil='tmux new -A -s util'
